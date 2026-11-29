@@ -1,0 +1,18 @@
+Feature: Login
+Scenario: Sucessful loginwith valid Credential
+
+Given:  User Lunch Chrome Browser
+When :  User opens url "http://admin-demo.nopcommerce.com/login"
+And  : User enters Email as "admin@yourstore.com" and Password as "admin"
+And  :click on login
+Then : Page Title should be "Dashboard / nopCommerce administration"
+When : User click on Log out link
+Then :Page title Shouled be "Your Store. Login"
+And  : Close Browser
+
+Given: User lunach the Browser
+When :User opens url "http://admin-demo.nopcommerce.com/login";
+And  : user enters 2Email As "admin@yourstore.com" and Password as "admin"
+And  :Click on Login 
+
+

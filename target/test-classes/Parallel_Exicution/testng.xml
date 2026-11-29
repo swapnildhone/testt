@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="parallel_Exicution" parallel="classes"
+	thread-count="2">
+
+	<test name="parallelsuite">
+
+		<classes>
+			<class name="Parallel_Exicution.Class_A" />
+			<class name="Parallel_Exicution.Class_B" />
+		</classes>
+
+
+	</test>
+
+
+</suite>

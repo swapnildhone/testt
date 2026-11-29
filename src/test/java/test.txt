@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+	
+  <test name="test">
+	  <groups>
+            <run>
+                <include name="test"/>
+            </run>
+        </groups>
+    <classes>
+      <class name="TestNG_Test.A"/>
+      <class name="TestNG_Test.B"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+

@@ -112,10 +112,5 @@
 	    <version>0.1.55</version>
 	    <scope>compile</scope>
 	</dependency>
-        <dependency>
-        	<groupId>com.cjc.demoblaze.webapp.page</groupId>
-        	<artifactId>DEMOBLAZEproject</artifactId>
-        	<version>0.0.1-SNAPSHOT</version>
-        </dependency>
     </dependencies>
 </project>
